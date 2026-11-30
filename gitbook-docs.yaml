@@ -48,7 +48,7 @@ site:
     - type: section
       key: section-2
       title: CBACABLab Documentation
-      path: creating-visualizations
+      path: cbacablab-documentation
       description: ""
       icon: github
       children:
