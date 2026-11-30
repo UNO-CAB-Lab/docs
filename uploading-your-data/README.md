@@ -1,7 +1,7 @@
 ---
 description: >-
-  Learn about the three types of data you'll receive from the CAB Lab when
-  you're ready to analyze your results.
+  Learn about the data files you'll receive from the CAB Lab when you're ready
+  to analyze your results.
 ---
 
 # Getting Your Data
