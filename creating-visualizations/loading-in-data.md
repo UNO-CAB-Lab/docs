@@ -1,3 +1,7 @@
+---
+description: Learn about the functions involved in loading in your data.
+---
+
 # Loading in Data
 
 After you've defined your analysis notebook settings, you'll need to load in your data files.&#x20;
@@ -42,4 +46,28 @@ CBACABLab.LoadSensorData(
 CBACABLab.ListQuestions(DATABASE)
 ```
 {% endcode %}
+
+To learn more about Python syntax, we recommend that you consult Python's [<mark style="color:$primary;">Beginner's Guide</mark>](https://wiki.python.org/python/getting-started/BeginnersGuide/NonProgrammers.html).
+
+#### Load Survey Data
+
+{% code expandable="true" %}
+```py
+LoadSurveyData(databaseName=DATABASE, surveyName=SURVEY_FILE)
+```
+{% endcode %}
+
+As the name suggests, LoadSurveyData loads the Qualtrics data you receive from the CAB Lab. Specifically, it inserts survey responses from your Excel file into a SQLite database.&#x20;
+
+**Arguments**
+
+&#x20;databaseName:&#x20;
+
+surveyName:
+
+#### Load Sensor Data
+
+#### List Questions
+
+
 
